@@ -1,0 +1,15 @@
+node_modules/
+out/
+.film/
+film/
+archive/
+.env
+.env.local
+.DS_Store
+
+# heavy media stays local: renders are reproducible from logs/fal-session.jsonl request ids
+public/renders/*.mp4
+
+# review media is local working material; only the takes board ships
+review/*
+!review/storyboard.html

@@ -1,0 +1,252 @@
+[
+  {
+    "file": "S10A.png",
+    "endpoint": "fal-ai/nano-banana-2",
+    "seed": 1913,
+    "prompt": "A flat painted square filled with concentric rings of vermilion red, saffron yellow and royal blue on matte black, 1913 color-study style, matte gouache surface, perfectly still. Bauhaus modernist still-life, one single iconic object centered on a deep matte-black void, dramatic single-source museum chiaroscuro, extreme macro tactile detail, restrained geometric composition, subtle 16mm film grain, 1920s modernist palette — cadmium yellow, cobalt blue, vermilion red — shot on 65mm, shallow depth of field, cinematic 16:9, no text, no lettering, no watermark",
+    "url": "https://v3b.fal.media/files/b/0aa2a93a/liaP5ksz7eApqdQp887aZ_IbqrG5eU.png"
+  },
+  {
+    "file": "S10B.png",
+    "endpoint": "fal-ai/nano-banana-2/edit",
+    "seed": 1913,
+    "prompt": "Transform this exact scene while keeping the same object, camera framing, lighting direction and black void background: the same concentric composition transformed into a glossy spinning vinyl record — the painted rings become grooves catching the light, colors glowing, motion blur on the outer edge, alive. Bauhaus modernist still-life, one single iconic object centered on a deep matte-black void, dramatic single-source museum chiaroscuro, extreme macro tactile detail, restrained geometric composition, subtle 16mm film grain, 1920s modernist palette — cadmium yellow, cobalt blue, vermilion red — shot on 65mm, shallow depth of field, cinematic 16:9, no text, no lettering, no watermark",
+    "url": "https://v3b.fal.media/files/b/0aa2a94a/EvJhRDBogHq4zU8cA-AXA_kG3dT3gg.png"
+  },
+  {
+    "file": "S1A.png",
+    "endpoint": "fal-ai/nano-banana-2",
+    "seed": 1911,
+    "prompt": "Extreme macro of a polished brass trumpet bell rising out of pure darkness, one shaft of warm tungsten light catching the rim, a single bead of condensation on the metal. Bauhaus modernist still-life, one single iconic object centered on a deep matte-black void, dramatic single-source museum chiaroscuro, extreme macro tactile detail, restrained geometric composition, subtle 16mm film grain, 1920s modernist palette — cadmium yellow, cobalt blue, vermilion red — shot on 65mm, shallow depth of field, cinematic 16:9, no text, no lettering, no watermark",
+    "url": "https://v3b.fal.media/files/b/0aa2a9b9/lkHGJbXPQETJxJzaBviOF_3LvW8pn2.png"
+  },
+  {
+    "file": "S1B.png",
+    "endpoint": "fal-ai/nano-banana-2/edit",
+    "seed": 1911,
+    "prompt": "Transform this exact scene while keeping the same object, camera framing, lighting direction and black void background: the same brass trumpet bell now overflowing with luminous liquid gold light, molten cadmium yellow pouring from the bell toward the camera, the glow blooming. Bauhaus modernist still-life, one single iconic object centered on a deep matte-black void, dramatic single-source museum chiaroscuro, extreme macro tactile detail, restrained geometric composition, subtle 16mm film grain, 1920s modernist palette — cadmium yellow, cobalt blue, vermilion red — shot on 65mm, shallow depth of field, cinematic 16:9, no text, no lettering, no watermark",
+    "url": "https://v3b.fal.media/files/b/0aa2a9bc/CtF3YODbHb7z_0Gba1MKR_aP0NyIw0.png"
+  },
+  {
+    "file": "S2A.png",
+    "endpoint": "fal-ai/nano-banana-2",
+    "seed": 1912,
+    "prompt": "A stream of luminous liquid gold light suspended mid-air over darkness, thickening and beginning to fall, glowing cadmium yellow. Bauhaus modernist still-life, one single iconic object centered on a deep matte-black void, dramatic single-source museum chiaroscuro, extreme macro tactile detail, restrained geometric composition, subtle 16mm film grain, 1920s modernist palette — cadmium yellow, cobalt blue, vermilion red — shot on 65mm, shallow depth of field, cinematic 16:9, no text, no lettering, no watermark",
+    "url": "https://v3b.fal.media/files/b/0aa2a9be/yf-3olI8aVkUsrqoOZElX_HJJLqjyA.png"
+  },
+  {
+    "file": "S2B.png",
+    "endpoint": "fal-ai/nano-banana-2/edit",
+    "seed": 1912,
+    "prompt": "Transform this exact scene while keeping the same object, camera framing, lighting direction and black void background: the stream of gold light become thick golden saffron honey drizzling in one slow glistening ribbon, real saffron threads suspended inside the honey, viscous, mouth-watering macro detail. Bauhaus modernist still-life, one single iconic object centered on a deep matte-black void, dramatic single-source museum chiaroscuro, extreme macro tactile detail, restrained geometric composition, subtle 16mm film grain, 1920s modernist palette — cadmium yellow, cobalt blue, vermilion red — shot on 65mm, shallow depth of field, cinematic 16:9, no text, no lettering, no watermark",
+    "url": "https://v3b.fal.media/files/b/0aa2a9c2/tUQ0uxR96uIp1n_hojNDS_eX9HbDXm.png"
+  },
+  {
+    "file": "S3A.png",
+    "endpoint": "fal-ai/nano-banana-2/edit",
+    "seed": 1913,
+    "prompt": "Transform this exact scene while keeping the same object, camera framing, lighting direction and black void background: the ribbon of honey become a bead of thick cadmium-yellow oil paint gathering on the tip of a fine sable paintbrush held above a dark wooden painter's palette. Bauhaus modernist still-life, one single iconic object centered on a deep matte-black void, dramatic single-source museum chiaroscuro, extreme macro tactile detail, restrained geometric composition, subtle 16mm film grain, 1920s modernist palette — cadmium yellow, cobalt blue, vermilion red — shot on 65mm, shallow depth of field, cinematic 16:9, no text, no lettering, no watermark",
+    "url": "https://v3b.fal.media/files/b/0aa2a9c6/VWQ4cb_mR8UhyKelQI68H_w2OXADvb.png"
+  },
+  {
+    "file": "S3M.png",
+    "endpoint": "fal-ai/nano-banana-2/edit",
+    "seed": 1913,
+    "prompt": "Transform this exact scene while keeping the same object, camera framing, lighting direction and black void background: the painter's hand lifting the loaded brush upward, the wet yellow paint beginning to rise weightlessly off the bristles as a ribbon of pure floating color. Bauhaus modernist still-life, one single iconic object centered on a deep matte-black void, dramatic single-source museum chiaroscuro, extreme macro tactile detail, restrained geometric composition, subtle 16mm film grain, 1920s modernist palette — cadmium yellow, cobalt blue, vermilion red — shot on 65mm, shallow depth of field, cinematic 16:9, no text, no lettering, no watermark",
+    "url": "https://v3b.fal.media/files/b/0aa2a9c9/lEuA5h1yvJYlNZOILn9NZ_R1ax77Yt.png"
+  },
+  {
+    "file": "S3B.png",
+    "endpoint": "fal-ai/nano-banana-2/edit",
+    "seed": 1913,
+    "prompt": "Transform this exact scene while keeping the same object, camera framing, lighting direction and black void background: the risen paint bloomed into abstract floating Kandinsky forms — a yellow circle, red triangle, blue arc — suspended in the darkness of a vast 1900s gilded opera house, box seats faint in shadow. Bauhaus modernist still-life, one single iconic object centered on a deep matte-black void, dramatic single-source museum chiaroscuro, extreme macro tactile detail, restrained geometric composition, subtle 16mm film grain, 1920s modernist palette — cadmium yellow, cobalt blue, vermilion red — shot on 65mm, shallow depth of field, cinematic 16:9, no text, no lettering, no watermark",
+    "url": "https://v3b.fal.media/files/b/0aa2a9ce/j-mgaYKjUg2DUvIP_9iaJ_fuWna4nt.png"
+  },
+  {
+    "file": "S4A.png",
+    "endpoint": "fal-ai/nano-banana-2/edit",
+    "seed": 1922,
+    "prompt": "Transform this exact scene while keeping the same object, camera framing, lighting direction and black void background: the floating colored forms cooling and condensing toward one dark elegant shape at center, the warm light turning deep cobalt blue. Bauhaus modernist still-life, one single iconic object centered on a deep matte-black void, dramatic single-source museum chiaroscuro, extreme macro tactile detail, restrained geometric composition, subtle 16mm film grain, 1920s modernist palette — cadmium yellow, cobalt blue, vermilion red — shot on 65mm, shallow depth of field, cinematic 16:9, no text, no lettering, no watermark",
+    "url": "https://v3b.fal.media/files/b/0aa2a9df/eu8SQRi0i2i2IHKVU7mGS_BNHqFxQi.png"
+  },
+  {
+    "file": "S4B.png",
+    "endpoint": "fal-ai/nano-banana-2/edit",
+    "seed": 1922,
+    "prompt": "Transform this exact scene while keeping the same object, camera framing, lighting direction and black void background: the forms fully resolved into the carved scroll and neck of a cello, deep cobalt light raking the lacquered wood, one string catching the light, extreme macro. Bauhaus modernist still-life, one single iconic object centered on a deep matte-black void, dramatic single-source museum chiaroscuro, extreme macro tactile detail, restrained geometric composition, subtle 16mm film grain, 1920s modernist palette — cadmium yellow, cobalt blue, vermilion red — shot on 65mm, shallow depth of field, cinematic 16:9, no text, no lettering, no watermark",
+    "url": "https://v3b.fal.media/files/b/0aa2a9e2/kTdvErlSWUJh02_nuslud_n6Lu73ic.png"
+  },
+  {
+    "file": "S5A.png",
+    "endpoint": "fal-ai/nano-banana-2",
+    "seed": 1919,
+    "prompt": "Three parallel threads under tension on a wooden Bauhaus loom — one vermilion red, one cadmium yellow, one cobalt blue — raking side light, extreme macro of the fibers. Bauhaus modernist still-life, one single iconic object centered on a deep matte-black void, dramatic single-source museum chiaroscuro, extreme macro tactile detail, restrained geometric composition, subtle 16mm film grain, 1920s modernist palette — cadmium yellow, cobalt blue, vermilion red — shot on 65mm, shallow depth of field, cinematic 16:9, no text, no lettering, no watermark",
+    "url": "https://v3b.fal.media/files/b/0aa2a9e5/z_l61OEchWSOnJBhJVLUk_knwh82TR.png"
+  },
+  {
+    "file": "S5B.png",
+    "endpoint": "fal-ai/nano-banana-2/edit",
+    "seed": 1919,
+    "prompt": "Transform this exact scene while keeping the same object, camera framing, lighting direction and black void background: the three colored threads now woven tightly together into one dense geometric band of Bauhaus textile, red yellow and blue interlocked in a precise pattern, tactile wool detail. Bauhaus modernist still-life, one single iconic object centered on a deep matte-black void, dramatic single-source museum chiaroscuro, extreme macro tactile detail, restrained geometric composition, subtle 16mm film grain, 1920s modernist palette — cadmium yellow, cobalt blue, vermilion red — shot on 65mm, shallow depth of field, cinematic 16:9, no text, no lettering, no watermark",
+    "url": "https://v3b.fal.media/files/b/0aa2a9dc/vO-SoikNGAbSc9mtZo6L5_odeFO8OA.png"
+  },
+  {
+    "file": "S6A.png",
+    "endpoint": "fal-ai/nano-banana-2",
+    "seed": 1923,
+    "prompt": "A black fountain-pen nib touching black paper in darkness, one glistening bead of wet ink at the contact point, a single tiny point of red beginning to spread. Bauhaus modernist still-life, one single iconic object centered on a deep matte-black void, dramatic single-source museum chiaroscuro, extreme macro tactile detail, restrained geometric composition, subtle 16mm film grain, 1920s modernist palette — cadmium yellow, cobalt blue, vermilion red — shot on 65mm, shallow depth of field, cinematic 16:9, no text, no lettering, no watermark",
+    "url": "https://v3b.fal.media/files/b/0aa2a9de/8zRPdAkvdFFBisXaoOL6d_xcqCaMly.png"
+  },
+  {
+    "file": "S6B.png",
+    "endpoint": "fal-ai/nano-banana-2/edit",
+    "seed": 1923,
+    "prompt": "Transform this exact scene while keeping the same object, camera framing, lighting direction and black void background: the ink bloomed outward into one painted square filled with concentric rings of vermilion red, saffron yellow and royal blue on black, in the style of a 1913 color study, wet paint sheen still visible. Bauhaus modernist still-life, one single iconic object centered on a deep matte-black void, dramatic single-source museum chiaroscuro, extreme macro tactile detail, restrained geometric composition, subtle 16mm film grain, 1920s modernist palette — cadmium yellow, cobalt blue, vermilion red — shot on 65mm, shallow depth of field, cinematic 16:9, no text, no lettering, no watermark",
+    "url": "https://v3b.fal.media/files/b/0aa2a9ee/YN0YiMMBZacOlht80K-Jn_WjVnwMhG.png"
+  },
+  {
+    "file": "S7A.png",
+    "endpoint": "fal-ai/nano-banana-2/edit",
+    "seed": 1933,
+    "prompt": "Transform this exact scene while keeping the same object, camera framing, lighting direction and black void background: a brass phonograph tonearm and needle lowering toward the painted square of concentric rings, the colors just beginning to drain grey at the edges, fine ash starting to settle. Bauhaus modernist still-life, one single iconic object centered on a deep matte-black void, dramatic single-source museum chiaroscuro, extreme macro tactile detail, restrained geometric composition, subtle 16mm film grain, 1920s modernist palette — cadmium yellow, cobalt blue, vermilion red — shot on 65mm, shallow depth of field, cinematic 16:9, no text, no lettering, no watermark",
+    "url": "https://v3b.fal.media/files/b/0aa2a9e6/xkIZ_IQO9ELo-3yisubbt_76YKZTlt.png"
+  },
+  {
+    "file": "S7B.png",
+    "endpoint": "fal-ai/nano-banana-2/edit",
+    "seed": 1933,
+    "prompt": "Transform this exact scene while keeping the same object, camera framing, lighting direction and black void background: the needle resting silent on the now nearly colorless cracked dry paint — no groove, no sound — the square drained to greys, one last small gold ember of color at its center, a thin wisp of smoke rising. Bauhaus modernist still-life, one single iconic object centered on a deep matte-black void, dramatic single-source museum chiaroscuro, extreme macro tactile detail, restrained geometric composition, subtle 16mm film grain, 1920s modernist palette — cadmium yellow, cobalt blue, vermilion red — shot on 65mm, shallow depth of field, cinematic 16:9, no text, no lettering, no watermark",
+    "url": "https://v3b.fal.media/files/b/0aa2a9e9/q8RfQkra2nrvd2T8hmjIe_1BgaDOZB.png"
+  },
+  {
+    "file": "S8A.png",
+    "endpoint": "fal-ai/nano-banana-2",
+    "seed": 1944,
+    "prompt": "A single wilted rose the color of ash and grey, one petal mid-fall, the very last trace of red leaving its edges, lit by one cold fading light. Bauhaus modernist still-life, one single iconic object centered on a deep matte-black void, dramatic single-source museum chiaroscuro, extreme macro tactile detail, restrained geometric composition, subtle 16mm film grain, 1920s modernist palette — cadmium yellow, cobalt blue, vermilion red — shot on 65mm, shallow depth of field, cinematic 16:9, no text, no lettering, no watermark",
+    "url": "https://v3b.fal.media/files/b/0aa2a9ec/8dejO04CcNWBhr4R_usum_9FUTDpB7.png"
+  },
+  {
+    "file": "S8B.png",
+    "endpoint": "fal-ai/nano-banana-2/edit",
+    "seed": 1944,
+    "prompt": "Transform this exact scene while keeping the same object, camera framing, lighting direction and black void background: almost pure black — the rose dissolved to smoke, only the faintest grey after-image of a concentric circle fading into darkness. Bauhaus modernist still-life, one single iconic object centered on a deep matte-black void, dramatic single-source museum chiaroscuro, extreme macro tactile detail, restrained geometric composition, subtle 16mm film grain, 1920s modernist palette — cadmium yellow, cobalt blue, vermilion red — shot on 65mm, shallow depth of field, cinematic 16:9, no text, no lettering, no watermark",
+    "url": "https://v3b.fal.media/files/b/0aa2a9ef/SFgWInDEYYdPowEn144Dd_A7qe2kBV.png"
+  },
+  {
+    "file": "S9A.png",
+    "endpoint": "fal-ai/nano-banana-2",
+    "seed": 2026,
+    "prompt": "Pure black void with a single point of pure white light just igniting at the exact center, the first faint radiance beginning to spread. Bauhaus modernist still-life, one single iconic object centered on a deep matte-black void, dramatic single-source museum chiaroscuro, extreme macro tactile detail, restrained geometric composition, subtle 16mm film grain, 1920s modernist palette — cadmium yellow, cobalt blue, vermilion red — shot on 65mm, shallow depth of field, cinematic 16:9, no text, no lettering, no watermark",
+    "url": "https://v3b.fal.media/files/b/0aa2a9f4/qgjf4yxm7JBR--lGWIyWb_Jbps5h9f.png"
+  },
+  {
+    "file": "S9B.png",
+    "endpoint": "fal-ai/nano-banana-2/edit",
+    "seed": 2026,
+    "prompt": "Transform this exact scene while keeping the same object, camera framing, lighting direction and black void background: the light revealing a phonograph needle descending onto a spinning matte-black vinyl record, the point of contact glowing warm, macro, dramatic. Bauhaus modernist still-life, one single iconic object centered on a deep matte-black void, dramatic single-source museum chiaroscuro, extreme macro tactile detail, restrained geometric composition, subtle 16mm film grain, 1920s modernist palette — cadmium yellow, cobalt blue, vermilion red — shot on 65mm, shallow depth of field, cinematic 16:9, no text, no lettering, no watermark",
+    "url": "https://v3b.fal.media/files/b/0aa2a9f7/RU5HjkG0cD57EoJvKltSq_sCSHJvnc.png"
+  },
+  {
+    "file": "S11A.png",
+    "endpoint": "fal-ai/nano-banana-2",
+    "seed": 2009,
+    "prompt": "A cut blood orange glistening with fresh juice on black, flame-scarlet flesh in extreme saturated macro, one drop about to fall. Bauhaus modernist still-life, one single iconic object centered on a deep matte-black void, dramatic single-source museum chiaroscuro, extreme macro tactile detail, restrained geometric composition, subtle 16mm film grain, 1920s modernist palette — cadmium yellow, cobalt blue, vermilion red — shot on 65mm, shallow depth of field, cinematic 16:9, no text, no lettering, no watermark",
+    "url": "https://v3b.fal.media/files/b/0aa2a9fa/-WZc6H_eBd8vDHvyxr8aw_9vmbR4d5.png"
+  },
+  {
+    "file": "S11B.png",
+    "endpoint": "fal-ai/nano-banana-2/edit",
+    "seed": 2009,
+    "prompt": "Transform this exact scene while keeping the same object, camera framing, lighting direction and black void background: the orange dissolving into a swirl of sense-objects in colored motion — blood-orange segments, red desert heat-shimmer, falling white-orange blossom petals, a blooming cloud of green matcha powder — all mid-transformation. Bauhaus modernist still-life, one single iconic object centered on a deep matte-black void, dramatic single-source museum chiaroscuro, extreme macro tactile detail, restrained geometric composition, subtle 16mm film grain, 1920s modernist palette — cadmium yellow, cobalt blue, vermilion red — shot on 65mm, shallow depth of field, cinematic 16:9, no text, no lettering, no watermark",
+    "url": "https://v3b.fal.media/files/b/0aa2a9fd/vSzLiWYEq0GoWH8f_dG5D_aCBSQGnK.png"
+  },
+  {
+    "file": "S12A.png",
+    "endpoint": "fal-ai/nano-banana-2",
+    "seed": 2012,
+    "prompt": "Colored light and small sense-objects streaming toward one open human eye in darkness, the iris catching vermilion red, cadmium yellow and cobalt blue reflections. Bauhaus modernist still-life, one single iconic object centered on a deep matte-black void, dramatic single-source museum chiaroscuro, extreme macro tactile detail, restrained geometric composition, subtle 16mm film grain, 1920s modernist palette — cadmium yellow, cobalt blue, vermilion red — shot on 65mm, shallow depth of field, cinematic 16:9, no text, no lettering, no watermark",
+    "url": "https://v3b.fal.media/files/b/0aa2aa0c/JqRQJZod1gkg_bL2gkTF2_99D13xdl.png"
+  },
+  {
+    "file": "S12B.png",
+    "endpoint": "fal-ai/nano-banana-2/edit",
+    "seed": 2012,
+    "prompt": "Transform this exact scene while keeping the same object, camera framing, lighting direction and black void background: the iris blooming open into a radiant cosmos of concentric Kandinsky rings in red, yellow and blue, filling the frame with colored light. Bauhaus modernist still-life, one single iconic object centered on a deep matte-black void, dramatic single-source museum chiaroscuro, extreme macro tactile detail, restrained geometric composition, subtle 16mm film grain, 1920s modernist palette — cadmium yellow, cobalt blue, vermilion red — shot on 65mm, shallow depth of field, cinematic 16:9, no text, no lettering, no watermark",
+    "url": "https://v3b.fal.media/files/b/0aa2aa03/lKhxCxn0nwqdPpqWi8pjO_R6XyHEXL.png"
+  },
+  {
+    "file": "S13A.png",
+    "endpoint": "fal-ai/nano-banana-2",
+    "seed": 370,
+    "prompt": "Twelve glowing spinning vinyl records scattered across a black void, each one a different concentric color-key — crimson, gold, violet, teal, olive, cobalt — rushing toward formation. Bauhaus modernist still-life, one single iconic object centered on a deep matte-black void, dramatic single-source museum chiaroscuro, extreme macro tactile detail, restrained geometric composition, subtle 16mm film grain, 1920s modernist palette — cadmium yellow, cobalt blue, vermilion red — shot on 65mm, shallow depth of field, cinematic 16:9, no text, no lettering, no watermark",
+    "url": "https://v3b.fal.media/files/b/0aa2aa06/6m2_w_bTm7TWsNcxq8brH_4FSBPm1V.png"
+  },
+  {
+    "file": "S13B.png",
+    "endpoint": "fal-ai/nano-banana-2/edit",
+    "seed": 370,
+    "prompt": "Transform this exact scene while keeping the same object, camera framing, lighting direction and black void background: the twelve records settled into a perfect four-by-three grid and resolved into Kandinsky's 1913 painting Color Study Squares with Concentric Circles — twelve painted cells of concentric rings on their colored grounds, faithful to the original, gently glowing. Bauhaus modernist still-life, one single iconic object centered on a deep matte-black void, dramatic single-source museum chiaroscuro, extreme macro tactile detail, restrained geometric composition, subtle 16mm film grain, 1920s modernist palette — cadmium yellow, cobalt blue, vermilion red — shot on 65mm, shallow depth of field, cinematic 16:9, no text, no lettering, no watermark",
+    "url": "https://v3b.fal.media/files/b/0aa2aa09/9h-EPiwXyWulc_C4gGL5w_NQQiUN47.png"
+  },
+  {
+    "file": "S2B.png",
+    "seed": 1896,
+    "prompt": "The impressionist haystack painting dissolving — its brushstrokes melting into flowing molten gold and honey-colored light streaming downward, the canvas weave still faintly visible beneath the liquid color, dusk rose and violet remnants at the edges. hand-made surface, gouache and watercolor texture, visible paper grain, soft letterpress light, muted museum tones, subtle 16mm film grain, cinematic 16:9, no text, no watermark",
+    "url": "https://v3b.fal.media/files/b/0aa2acb8/7B-r_2lTyyQ-a8A-0b2lC_twPTU81J.png",
+    "pass": "adversarial-fix"
+  },
+  {
+    "file": "S3A.png",
+    "seed": 1897,
+    "prompt": "The molten gold color gathering and condensing into a thick bead of cadmium-yellow gouache on the tip of a fine sable paintbrush held above a worn wooden palette, watercolor pooling, paper texture behind. hand-made surface, gouache and watercolor texture, visible paper grain, soft letterpress light, muted museum tones, subtle 16mm film grain, cinematic 16:9, no text, no watermark",
+    "url": "https://v3b.fal.media/files/b/0aa2acca/9Ip7WF46Hm7aDuN09VBXW_jBST96nE.png",
+    "pass": "adversarial-fix"
+  },
+  {
+    "file": "S3M.png",
+    "seed": 1898,
+    "prompt": "The hand lifting the loaded brush upward, the wet paint rising weightlessly off the bristles as translucent ribbons of watercolor — the first letting-go. hand-made surface, gouache and watercolor texture, visible paper grain, soft letterpress light, muted museum tones, subtle 16mm film grain, cinematic 16:9, no text, no watermark",
+    "url": "https://v3b.fal.media/files/b/0aa2acc0/1mBRuxnkuuDduY82Nkt8M_Avl1KWwA.png",
+    "pass": "adversarial-fix"
+  },
+  {
+    "file": "S3B.png",
+    "seed": 1910,
+    "prompt": "Loose translucent watercolor forms floating weightless in a dark void — soft-edged washes of cadmium yellow, vermilion and cobalt like the first abstract watercolor ever painted, pigment blooming in air, delicate pencil traces visible, no recognizable objects. hand-made surface, gouache and watercolor texture, visible paper grain, soft letterpress light, muted museum tones, subtle 16mm film grain, cinematic 16:9, no text, no watermark",
+    "url": "https://v3b.fal.media/files/b/0aa2acc3/-teX7mEoRdDYxeHefJ-Nh_6FRSbjGe.png",
+    "pass": "adversarial-fix"
+  },
+  {
+    "file": "S7A.png",
+    "seed": 1933,
+    "prompt": "A brass phonograph tonearm and needle lowering toward this painting of concentric-circle squares — the painted colors just beginning to drain grey from the edges inward, fine ash settling on the gouache surface, one square still glowing warm. hand-made surface, gouache and watercolor texture, visible paper grain, soft letterpress light, muted museum tones, subtle 16mm film grain, cinematic 16:9, no text, no watermark",
+    "url": "https://v3b.fal.media/files/b/0aa2acc5/H3zV5fJafJl4ns8s2Csou_8VnuhRyl.png",
+    "pass": "adversarial-fix"
+  },
+  {
+    "file": "S8B.png",
+    "seed": 1944,
+    "prompt": "This last watercolour fading — its thin painted marks evaporating from the paper, most of the page already returned to blank cream emptiness, the faintest ghost of the composition remaining, the edges of the page darkening into black shadow. hand-made surface, gouache and watercolor texture, visible paper grain, soft letterpress light, muted museum tones, subtle 16mm film grain, cinematic 16:9, no text, no watermark",
+    "url": "https://v3b.fal.media/files/b/0aa2acc8/zlOyKm-uWG3E4ScTKarsg_9mBgKVUO.png",
+    "pass": "adversarial-fix"
+  },
+  {
+    "file": "S9B.png",
+    "seed": 2027,
+    "prompt": "The point of white light revealing a phonograph tonearm and needle descending onto a spinning matte-black vinyl record, the moment of contact glowing warm — nothing else in frame, no other objects, only the needle, the tonearm and the record in darkness, macro. hand-made surface, gouache and watercolor texture, visible paper grain, soft letterpress light, muted museum tones, subtle 16mm film grain, cinematic 16:9, no text, no watermark",
+    "url": "https://v3b.fal.media/files/b/0aa2accc/ajFFqaTtpggKmftSJfecB_9rtzmT7I.png",
+    "pass": "adversarial-fix"
+  },
+  {
+    "file": "S13A.png",
+    "seed": 371,
+    "prompt": "Exactly twelve vinyl records — each glowing a different color-key: crimson, gold, violet, teal, olive, cobalt, rose, amber — scattered floating in a deep black void like circles in a cosmic field, drifting toward formation, motion trails. hand-made surface, gouache and watercolor texture, visible paper grain, soft letterpress light, muted museum tones, subtle 16mm film grain, cinematic 16:9, no text, no watermark",
+    "url": "https://v3b.fal.media/files/b/0aa2accf/yVNISwrMf3tGR7OG6HzvP_0j2JVDc8.png",
+    "pass": "adversarial-fix"
+  },
+  {
+    "file": "S13B.png",
+    "seed": 372,
+    "pass": "adversarial-fix"
+  }
+]

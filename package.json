@@ -1,0 +1,27 @@
+{
+  "name": "klange",
+  "version": "0.1.0",
+  "private": true,
+  "description": "KLÄNGE — a Bauhaus docu-trailer. The man who heard color.",
+  "scripts": {
+    "predev": "node scripts/build-manifest.mjs",
+    "dev": "remotion studio",
+    "prerender": "node scripts/build-manifest.mjs",
+    "render": "remotion render Animatic out/animatic.mp4 --codec h264",
+    "render:hinge": "remotion render Hinge out/hinge.mp4 --codec h264",
+    "manifest": "node scripts/build-manifest.mjs",
+    "keyframes": "node scripts/gen-keyframes.mjs",
+    "audio": "node scripts/gen-audio.mjs"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.246",
+    "@remotion/media-utils": "4.0.246",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.246"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.12",
+    "typescript": "5.6.3"
+  }
+}
